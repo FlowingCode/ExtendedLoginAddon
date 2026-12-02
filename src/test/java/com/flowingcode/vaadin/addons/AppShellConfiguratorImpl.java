@@ -19,10 +19,11 @@
  */
 package com.flowingcode.vaadin.addons;
 
+import com.flowingcode.vaadin.addons.demo.DefaultDynamicTheme;
+import com.flowingcode.vaadin.addons.demo.DynamicTheme;
 import com.vaadin.flow.component.page.AppShellConfigurator;
-import com.vaadin.flow.theme.Theme;
 
-@Theme
+@DefaultDynamicTheme(DynamicTheme.LUMO)
 public class AppShellConfiguratorImpl implements AppShellConfigurator {
 
 }
